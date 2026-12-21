@@ -5,6 +5,6 @@ public class Calculator {
     }
 
     public static void main(String[] args) {
-        System.out.println(add(100, 200));
+        System.out.println(add(1000, 2000));
     }
 }
